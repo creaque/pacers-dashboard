@@ -1,0 +1,6 @@
+﻿# Nothing but the dashboard belongs in this public repo
+*
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
